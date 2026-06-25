@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Anahit
 
-<!--
-**anahitmayilyan/anahitmayilyan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Aspiring Data Scientist | Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I am an Information Systems student focused on Machine Learning and Data Science.  
+I enjoy working with data, building ML models, and solving real-world problems using Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I do
+- Machine Learning projects using Python
+- Data analysis and preprocessing
+- Building classification and regression models
+- Working with real datasets (Kaggle)
+
+---
+
+## 🧠 Skills
+- Python (Pandas, NumPy, Scikit-learn)
+- Machine Learning (Classification, Regression)
+- Data Preprocessing & Feature Engineering
+- Basic Deep Learning (TensorFlow / Keras)
+- Jupyter Notebook, Git & GitHub
+
+---
+
+## 📊 Projects
+🚢 Titanic Survival Prediction  
+- Built ML model using Random Forest  
+- Data cleaning + preprocessing  
+- Achieved ~81% accuracy  
+- Kaggle competition project  
+
+(📌 More projects coming soon)
+
+---
+
+## 🎯 Current Focus
+- Improving Machine Learning skills
+- Building portfolio projects
+- Preparing for Data Science internships
+
+---
+
+## 📫 Contact
+- Email: anahitmayilyan@icloud.com
+- GitHub: github.com/anahitmayilyan
+- LinkedIn: www.linkedin.com/in/anahitmayilyan
+
