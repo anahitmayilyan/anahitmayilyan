@@ -44,6 +44,6 @@ I enjoy working with data, building ML models, and solving real-world problems u
 
 ## 📫 Contact
 - Email: anahitmayilyan@icloud.com
-- GitHub: github.com/anahitmayilyan
+- GitHub: https://github.com/anahitmayilyan
 - LinkedIn: www.linkedin.com/in/anahitmayilyan
 
